@@ -14,9 +14,6 @@ PROJECTS = [  # (repo, title, type, two summary lines)
     ('agnosticAnomaly', 'agnosticAnomaly', 'Computer Vision', ('Few-shot defect detection with frozen', 'DINOv2 patch memory. Beat WACV 2025.')),
     ('efficient-inference-cv', 'Efficient Inference CV', 'Computer Vision', ('Async CV model serving at 277 req/s:', 'FastAPI, Redis, dynamic batching.')),
     ('ResearchFlow_AI', 'ResearchFlow AI', 'LLMs & NLP', ('Multi-agent LangGraph pipeline that', 'turns questions into validated reports.')),
-    ('deep-cnn-chest-xray', 'Chest X-ray CNN', 'Computer Vision', ('Deep CNN that detects pneumonia', 'from chest X-rays.')),
-    ('genAiA2', 'genAiA2', 'Generative AI', ('Denoising autoencoder and', 'CycleGAN experiments.')),
-    ('BarNap', 'BarNap', 'Mac Apps', ('Menu bar app that turns', 'the Touch Bar off.')),
 ]
 STACK = [
     ('Vision', ['PyTorch', 'YOLO', 'RT-DETR', 'SAM', 'DINOv2', 'OpenCV', 'ONNX']),
